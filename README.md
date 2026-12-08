@@ -6,24 +6,30 @@ Min side – arbeidsgiver er en samleside for digitale tjenester for arbeidsgive
 
 Min side – Arbeidsgiver har mange integrasjoner, ved lokal kjøring mocker vi alle i express-serveren
 
-- Installere avhengigheter i hovedmappen og i `./server/`: 
+Prosjektet bruker pnpm. Versjonen er låst i `packageManager` i begge `package.json`-filene.
+Rotprosjektet og `server/` har separate låsefiler og installeres hver for seg.
+
+Registryet for `@navikt` står i `pnpm-workspace.yaml`, én i rotmappen og én i `server/`.
+Sett opp tilgang til GitHub Packages i `~/.npmrc` på maskina di. Ikke legg tokens i repoet.
+
+- Installer avhengigheter i hovedmappen og i `./server/`
 ```bash
-npm install
-(cd ./server/ && npm install)
+pnpm install --frozen-lockfile
+pnpm --dir server install --frozen-lockfile
 ```
-- Start frontend-for-backend-serveren
+- Start BFF-serveren
 ```bash
-(cd ./server/ && npm start)
+pnpm --dir server start
 ```
 - Start frontend
 ```bash
-npm start
+pnpm dev
 ```
 
 ## Bygge frontend
 ```bash
-npm install
-npm run build
+pnpm install --frozen-lockfile
+pnpm run build
 ```
 ---
 

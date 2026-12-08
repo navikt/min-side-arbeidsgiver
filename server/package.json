@@ -3,6 +3,7 @@
     "version": "1.0.0",
     "license": "MIT",
     "type": "module",
+    "packageManager": "pnpm@12.26.0",
     "main": "server.js",
     "dependencies": {
         "@navikt/oasis": "^3.8.0",
