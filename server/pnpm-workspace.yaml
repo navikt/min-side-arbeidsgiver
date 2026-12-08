@@ -1,2 +1,6 @@
 packages:
   - "."
+registries:
+  https://npm.pkg.github.com/:
+    scopes:
+      - '@navikt'

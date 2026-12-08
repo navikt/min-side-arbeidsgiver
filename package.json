@@ -3,6 +3,7 @@
     "version": "0.1.0",
     "homepage": "/min-side-arbeidsgiver",
     "type": "module",
+    "packageManager": "pnpm@12.26.0",
     "dependencies": {
         "@faker-js/faker": "^10.6.0",
         "@grafana/faro-web-sdk": "^2.16.0",

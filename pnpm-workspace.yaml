@@ -4,5 +4,9 @@ allowBuilds:
   esbuild: true
   msw: false
   unrs-resolver: true
+registries:
+  https://npm.pkg.github.com/:
+    scopes:
+      - '@navikt'
 overrides:
   lodash: 4.18.1

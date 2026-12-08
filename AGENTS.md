@@ -49,14 +49,14 @@ build/                # Byggeresultat (generert, ikke commit)
 
 ```bash
 # Installer avhengigheter
-pnpm install
-(cd ./server && npm install)
+pnpm install --frozen-lockfile
+pnpm --dir server install --frozen-lockfile
 
 # Utvikling (frontend på :3000, krever backend på :8080)
 pnpm dev
 
 # Start backend (separat terminal)
-(cd ./server && npm start)
+pnpm --dir server start
 
 # Bygg
 pnpm build              # Full bygg (clean + compile + demo + production)
