@@ -10,3 +10,10 @@ registries:
       - '@navikt'
 overrides:
   lodash: 4.18.1
+  # CVE-2026-145158, CVE-2026-145164 til CVE-2026-145168.
+  # Fjern når dekoratøren trekker inn domutils >=4.1.0.
+  '@navikt/nav-dekoratoren-moduler@4.6.1>html-react-parser': 6.1.14
+  # CVE-2026-104852 og CVE-2026-114604. Fjern når GraphQL-verktøyene løser >=12.0.2.
+  '@graphql-tools/utils@<=12.0.1': 12.1.0
+  # CVE-2026-118764 og CVE-2026-140006. Fjern når graphql-config bruker minimatch >=11.0.10.
+  'graphql-config@5.1.6>minimatch': 11.0.10
