@@ -202,7 +202,7 @@ importers:
         version: 7.40.0
       '@navikt/arbeidsgiver-notifikasjon-widget':
         specifier: 8.0.5
-        version: 8.0.5(@navikt/aksel-icons@7.40.0)(@navikt/ds-css@7.40.0)(@navikt/ds-react@7.40.0(@types/react@19.2.18)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@navikt/nav-dekoratoren-moduler@4.6.1(html-react-parser@6.1.14(@types/react@19.2.18)(react@19.3.1))(react@19.3.1))(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
+        version: 8.0.5(@navikt/aksel-icons@7.40.0)(@navikt/ds-css@7.40.0)(@navikt/ds-react@7.40.0(@types/react@19.2.18)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@navikt/nav-dekoratoren-moduler@4.6.1(html-react-parser@6.1.14(@types/react@19.2.18)(react@19.3.1))(react@19.3.1))(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.4))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
       '@navikt/ds-css':
         specifier: ^7.40.0
         version: 7.40.0
@@ -251,7 +251,7 @@ importers:
     devDependencies:
       '@apollo/client':
         specifier: ^3.14.1
-        version: 3.14.1(@types/react@19.2.18)(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.1))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 3.14.1(@types/react@19.2.18)(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.4))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@eslint/eslintrc':
         specifier: ^3.3.7
         version: 3.3.7(supports-color@7.2.0)
@@ -3392,8 +3392,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   jsesc@3.1.0:
@@ -4618,8 +4618,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -4670,7 +4670,7 @@ snapshots:
 
   '@adobe/css-tools@4.5.0': {}
 
-  '@apollo/client@3.14.1(@types/react@19.2.18)(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.1))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@apollo/client@3.14.1(@types/react@19.2.18)(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.4))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.15.0)
       '@wry/caches': 1.0.1
@@ -4687,13 +4687,13 @@ snapshots:
       tslib: 2.8.1
       zen-observable-ts: 1.2.5
     optionalDependencies:
-      graphql-ws: 6.2.1(graphql@16.15.0)(ws@8.23.1)
+      graphql-ws: 6.2.1(graphql@16.15.0)(ws@8.23.4)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@types/react'
 
-  '@apollo/client@4.1.6(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.1))(graphql@16.13.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
+  '@apollo/client@4.1.6(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.4))(graphql@16.13.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.13.1)
       '@wry/caches': 1.0.1
@@ -4705,7 +4705,7 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.8.1
     optionalDependencies:
-      graphql-ws: 6.2.1(graphql@16.15.0)(ws@8.23.1)
+      graphql-ws: 6.2.1(graphql@16.15.0)(ws@8.23.4)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -5522,7 +5522,7 @@ snapshots:
       globals: 14.0.0
       ignore: 5.3.2
       import-fresh: 3.3.1
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       minimatch: 3.1.5
       strip-json-comments: 3.1.1
     transitivePeerDependencies:
@@ -5852,10 +5852,10 @@ snapshots:
       '@graphql-tools/utils': 12.1.0(graphql@16.15.0)
       '@whatwg-node/disposablestack': 0.0.6
       graphql: 16.15.0
-      graphql-ws: 6.2.1(graphql@16.15.0)(ws@8.23.1)
-      isomorphic-ws: 5.0.0(ws@8.23.1)
+      graphql-ws: 6.2.1(graphql@16.15.0)(ws@8.23.4)
+      isomorphic-ws: 5.0.0(ws@8.23.4)
       tslib: 2.8.1
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - '@fastify/websocket'
       - bufferutil
@@ -5868,10 +5868,10 @@ snapshots:
       '@graphql-tools/utils': 12.1.0(graphql@16.15.0)
       '@whatwg-node/disposablestack': 0.0.6
       graphql: 16.15.0
-      graphql-ws: 6.2.1(graphql@16.15.0)(ws@8.23.1)
-      isows: 1.0.7(ws@8.23.1)
+      graphql-ws: 6.2.1(graphql@16.15.0)(ws@8.23.4)
+      isows: 1.0.7(ws@8.23.4)
       tslib: 2.8.1
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - '@fastify/websocket'
       - bufferutil
@@ -5913,9 +5913,9 @@ snapshots:
       '@graphql-tools/utils': 12.1.0(graphql@16.15.0)
       '@types/ws': 8.18.2
       graphql: 16.15.0
-      isomorphic-ws: 5.0.0(ws@8.23.1)
+      isomorphic-ws: 5.0.0(ws@8.23.4)
       tslib: 2.8.1
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -6026,7 +6026,7 @@ snapshots:
       http-proxy-agent: 7.0.2(supports-color@7.2.0)
       https-proxy-agent: 7.0.6(supports-color@7.2.0)
       jose: 5.10.0
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       lodash: 4.18.1
       scuid: 1.1.0
       tslib: 2.8.1
@@ -6065,10 +6065,10 @@ snapshots:
       '@whatwg-node/fetch': 0.10.13
       '@whatwg-node/promise-helpers': 1.3.2
       graphql: 16.15.0
-      isomorphic-ws: 5.0.0(ws@8.23.1)
+      isomorphic-ws: 5.0.0(ws@8.23.4)
       sync-fetch: 0.6.0-2
       tslib: 2.8.1
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - '@fastify/websocket'
       - '@types/node'
@@ -6087,10 +6087,10 @@ snapshots:
       '@whatwg-node/fetch': 0.10.13
       '@whatwg-node/promise-helpers': 1.3.2
       graphql: 16.15.0
-      isomorphic-ws: 5.0.0(ws@8.23.1)
+      isomorphic-ws: 5.0.0(ws@8.23.4)
       sync-fetch: 0.6.0
       tslib: 2.8.1
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - '@fastify/websocket'
       - '@types/node'
@@ -6257,9 +6257,9 @@ snapshots:
 
   '@navikt/analytics-types@0.0.9': {}
 
-  '@navikt/arbeidsgiver-notifikasjon-widget@8.0.5(@navikt/aksel-icons@7.40.0)(@navikt/ds-css@7.40.0)(@navikt/ds-react@7.40.0(@types/react@19.2.18)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@navikt/nav-dekoratoren-moduler@4.6.1(html-react-parser@6.1.14(@types/react@19.2.18)(react@19.3.1))(react@19.3.1))(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
+  '@navikt/arbeidsgiver-notifikasjon-widget@8.0.5(@navikt/aksel-icons@7.40.0)(@navikt/ds-css@7.40.0)(@navikt/ds-react@7.40.0(@types/react@19.2.18)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@navikt/nav-dekoratoren-moduler@4.6.1(html-react-parser@6.1.14(@types/react@19.2.18)(react@19.3.1))(react@19.3.1))(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.4))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@apollo/client': 4.1.6(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.1))(graphql@16.13.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
+      '@apollo/client': 4.1.6(graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.4))(graphql@16.13.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
       '@navikt/aksel-icons': 7.40.0
       '@navikt/ds-css': 7.40.0
       '@navikt/ds-react': 7.40.0(@types/react@19.2.18)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -7191,7 +7191,7 @@ snapshots:
   cosmiconfig@8.3.6(typescript@5.9.3):
     dependencies:
       import-fresh: 3.3.1
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       parse-json: 5.2.0
       path-type: 4.0.0
     optionalDependencies:
@@ -7796,11 +7796,11 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.8.1
 
-  graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.1):
+  graphql-ws@6.2.1(graphql@16.15.0)(ws@8.23.4):
     dependencies:
       graphql: 16.15.0
     optionalDependencies:
-      ws: 8.23.1
+      ws: 8.23.4
 
   graphql@16.13.1: {}
 
@@ -7814,7 +7814,7 @@ snapshots:
       buffer-image-size: 0.6.4
       entities: 7.0.1
       whatwg-mimetype: 3.0.0
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -8107,13 +8107,13 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  isomorphic-ws@5.0.0(ws@8.23.1):
+  isomorphic-ws@5.0.0(ws@8.23.4):
     dependencies:
-      ws: 8.23.1
+      ws: 8.23.4
 
-  isows@1.0.7(ws@8.23.1):
+  isows@1.0.7(ws@8.23.4):
     dependencies:
-      ws: 8.23.1
+      ws: 8.23.4
 
   jest-axe@10.0.0:
     dependencies:
@@ -8193,7 +8193,7 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -9462,7 +9462,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.23.1: {}
+  ws@8.23.4: {}
 
   y18n@5.0.8: {}
 
